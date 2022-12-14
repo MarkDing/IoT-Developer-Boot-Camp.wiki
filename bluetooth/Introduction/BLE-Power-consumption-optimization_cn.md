@@ -1,4 +1,4 @@
-[English](BLE-Power-consumption-optimization.md) | 中文
+[English](BLE-Power-consumption-optimization) | 中文
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>
@@ -6,17 +6,17 @@
 - [1. 概述](#1-概述)
 - [2. 电流消耗的测试工具](#2-电流消耗的测试工具)
 - [3. 优化电流消耗的方法](#3-优化电流消耗的方法)
-  - [3.1. 电流消耗: Advertising Interval](#31-电流消耗-advertising-interval)
-  - [3.2. TX power: 0 dBm vs 8 dBm](#32-tx-power-0-dBm-vs-8-dBm)
-  - [3.3. 电流消耗: Connectable vs Non-Connectable Advertising 模式](#33-电流消耗-connectable-vs-non-Connectable-advertising-模式)
-  - [3.4. 电流消耗: Deep Sleep Mode](#34-电流消耗-Deep-Sleep-Mode)
-  - [3.5. 电流消耗: Connection Interval](#35-电流消耗-connection-interval)
-  - [3.6. 电流消耗: Peripheral Latency](#36-电流消耗-peripheral-latency)
-  - [3.7.电流消耗: 1M vs 2M PHY](#37-电流消耗-1M-vs-2M-PHY)
-  - [3.8. 强制无线电空闲状态命令](#38-强制无线电空闲状态命令)
-  - [3.9. LE Power Control](#39-LE-power-control)
-- [4. 实验](#4-实验)
-- [5. 总结](#5-总结)
+  - [3.1 电流消耗: Advertising Interval](#31-电流消耗-advertising-interval)
+  - [3.2 TX power: 0 dBm vs 8 dBm](#32-tx-power-0-dbm-vs-8-dbm)
+  - [3.3 电流消耗: Connectable vs Non-Connectable Advertising 模式](#33-电流消耗-connectable-vs-non-connectable-advertising-模式)
+  - [3.4 电流消耗: Deep Sleep Mode](#34-电流消耗-deep-sleep-mode)
+  - [3.5 电流消耗: Connection Interval](#35-电流消耗-connection-interval)
+  - [3.6 电流消耗: Peripheral Latency](#36-电流消耗-peripheral-latency)
+  - [3.7 电流消耗: 1M vs 2M PHY](#37-电流消耗-1m-vs-2m-phy)
+  - [3.8 强制无线电进入空闲状态命令](#38-强制无线电进入空闲状态命令)
+  - [3.9. LE Power Control](#39-le-power-control)
+- [4.实验(Demo 设置)](#4实验demo-设置)
+- [4.总结](#4总结)
 - [Reference](#reference)
 </details>
 

@@ -1,4 +1,4 @@
-English | [中文](EFR32xG24-Product-Introduction-and-Bluetooth-Development-Start-Guide-cn.md) 
+English | [中文](EFR32xG24-Product-Introduction-and-Bluetooth-Development-Start-Guide-cn) 
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>

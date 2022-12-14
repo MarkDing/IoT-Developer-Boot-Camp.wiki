@@ -1,28 +1,28 @@
-[English](MG24-Bluetooth-OTA-hands-on.md) | 中文
+[English](MG24-Bluetooth-OTA-hands-on) | 中文
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>
 
 - [1. 概述](#1-概述)
-- [2. Bootloader 简介](#2-Bootloader-简介)
-- [3. Bluetooth OTA 升级](#3-Bluetooth-OTA-升级)
-  - [3.1. 使用 AppLoader 进行设备固件升级(In-Place OTA)](#31-使用-AppLoader-进行设备固件升级In-Place-OTA)
-    - [3.1.1. AppLoader 简介](#311-AppLoader-简介)
-    - [3.1.2. 基于 SDK Version 4.0 的 Gecko Bootloader 配置](#312-基于-SDK-Version-4.0-的-Gecko-Bootloader-配置)
-    - [3.1.3. In-Place OTA 升级过程](#313-In-Place-OTA-升级过程)
+- [2. Bootloader 简介](#2-bootloader-简介)
+- [3. Bluetooth OTA 升级](#3-bluetooth-ota-升级)
+  - [3.1. 使用 AppLoader 进行设备固件升级(In-Place OTA)](#31-使用-apploader-进行设备固件升级in-place-ota)
+    - [3.1.1. Apploader 简介](#311-apploader-简介)
+    - [3.1.2. 基于 SDK Version 4.0 的 Gecko Bootloader 配置](#312-基于-sdk-version-40-的-gecko-bootloader-配置)
+    - [3.1.3. In-Place OTA 升级过程](#313-in-place-ota-升级过程)
       - [3.1.3.1. 固件部分更新的基本步骤](#3131-固件部分更新的基本步骤)
-      - [3.1.3.2. 固件全部更新的基本步骤](#3132-固件全部更新的基本步骤) 
-      - [3.1.3.3. 从用户应用程序触发重启到DFU模式](#3133-从用户应用程序触发重启到DFU模式)
-  - [3.2. 在用户应用程序中实现设备固件更新 ](#32-在用户应用程序中实现设备固件更新)
-    - [3.2.1. 从用户应用程序更新固件的基本步骤 ](#321-从用户应用程序更新固件的基本步骤)
-    - [3.2.2. 使能 Gecko Bootloader API](#322-使能-Gecko-Bootloader-API)
-    - [3.2.3. 应用程序完成蓝牙 OTA 更新示例实现](#323-应用程序完成蓝牙-OTA-更新示例实现)
-    - [3.3. Silicon Labs OTA GATT Service](#33-Silicon-Labs-OTA-GATT-Service)
-- [4. 实验](#4-实验)
-  - [4.1. 实验介绍](#41-实验介绍)
-  - [4.2. 实验工具准备](#42-Lab-Requirements)
-  - [4.3. In-Place OTA 实验步骤](#43-In-Place-OTA-实验步骤)
-  - [4.4. User Application DFU 实验步骤](#44-User-Application-DFU-实验步骤)
+      - [3.1.3.2. 固件全部更新的基本步骤](#3132-固件全部更新的基本步骤)
+      - [3.1.3.3. 用户应用程序触发重启到DFU模式](#3133-用户应用程序触发重启到dfu模式)
+  - [3.2. 在用户应用程序中实现设备固件更新](#32-在用户应用程序中实现设备固件更新)
+    - [3.2.1. 用户应用程序更新固件的基本步骤](#321-用户应用程序更新固件的基本步骤)
+    - [3.2.2. 使能 Gecko Bootloader API](#322-使能-gecko-bootloader-api)
+    - [3.2.3. 应用程序完成蓝牙 OTA 更新的示例实现](#323-应用程序完成蓝牙-ota-更新的示例实现)
+  - [3.3 Silicon Labs OTA GATT Service](#33-silicon-labs-ota-gatt-service)
+- [4 实验](#4-实验)
+  - [4.1 实验介绍](#41-实验介绍)
+  - [4.2 实验工具准备](#42-实验工具准备)
+  - [4.3 In-Place OTA 实验步骤](#43-in-place-ota-实验步骤)
+  - [4.4. 用户应用程序 DFU 实验步骤](#44-用户应用程序-dfu-实验步骤)
 - [参考文档](#参考文档)
 </details>
 

@@ -1,23 +1,23 @@
-English | [中文](Bluetooth-Smart-Key-and-Demo-cn.md) 
+English | [中文](Bluetooth-Smart-Key-and-Demo-cn) 
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>
 
 - [1. Overview](#1-overview)
 - [2. Technical Introduction](#2-technical-introduction)
-    - [2.1. HID](#21-hid)
-      - [2.1.1. Security](#211-security)
-      - [2.1.2.  Reconnection](#212-reconnection)
-    - [2.2. RSSI to Distance](#22-rssi-to-distance)
-      - [2.2.1 RSSI](#221-rssi)
-      - [2.2.2. Convert RSSI to Distance](#222-convert-rssi-to-distance)
-    - [2.3. Workflow](#23-workflow)
+  - [2.1. HID](#21-hid)
+  - [2.1.1. Security](#211-security)
+  - [2.1.2. Auto Reconnection](#212-auto-reconnection)
+  - [2.2. RSSI to Distance](#22-rssi-to-distance)
+    - [2.2.1 RSSI](#221-rssi)
+    - [2.2.2. Convert RSSI to Distance](#222-convert-rssi-to-distance)
+  - [2.3. Workflow](#23-workflow)
 - [3. Demo Setup](#3-demo-setup)
-    - [3.1. Prerequisites](#31-prerequisites)
-      - [3.1.1. Hardware Requirements](#311-hardware-requirements)
-      - [3.1.2. Software Requirements](#312-software-requirements)
-    - [3.2. Project Setup](#32-project-setup)
-    - [3.3 Demo](#33-demo)
+  - [3.1. Prerequisites](#31-prerequisites)
+    - [3.1.1. Hardware Requirements](#311-hardware-requirements)
+    - [3.1.2. Software Requirements](#312-software-requirements)
+  - [3.2. Project Setup](#32-project-setup)
+  - [3.3 Demo](#33-demo)
 - [Reference](#reference)
 
 </details>

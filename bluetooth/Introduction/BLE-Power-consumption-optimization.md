@@ -1,20 +1,20 @@
-English | [中文](BLE-Power-consumption-optimization_cn.md)
+English | [中文](BLE-Power-consumption-optimization_cn)
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>
 
 - [1. Overview](#1-overview)
-- [2. Current Consumption Test Tool ](#2-current-consumption-test-tool)
+- [2. Current Consumption Test Tool](#2-current-consumption-test-tool)
 - [3. Optimizing Current Consumption](#3-optimizing-current-consumption)
   - [3.1. Advertising Interval vs Current Consumption](#31-advertising-interval-vs-current-consumption)
-  - [3.2. TX power: 0 dBm vs 8 dBm](#32-tx-power-0-dBm-vs-8-dBm)
-  - [3.3. Current Profile: Connectable vs Non-Connectable Advertising Mode](#33-current-profile-connectable-vs-non-Connectable-advertising-mode)
+  - [3.2. TX power: 0 dBm vs 8 dBm](#32-tx-power-0-dbm-vs-8-dbm)
+  - [3.3. Current Profile: Connectable vs Non-Connectable Advertising Mode](#33-current-profile-connectable-vs-non-connectable-advertising-mode)
   - [3.4. Current Profile: Deep Sleep Mode](#34-current-profile-deep-sleep-mode)
   - [3.5. Current Profile: Connection Interval](#35-current-profile-connection-interval)
   - [3.6. Current Profile: Peripheral Latency](#36-current-profile-peripheral-latency)
-  - [3.7. Current Consumption: 1M vs 2M PHY](#37-current-consumption-1M-vs-2M-PHY)
+  - [3.7. Current Consumption: 1M vs 2M PHY](#37-current-consumption-1m-vs-2m-phy)
   - [3.8. The Command of Force Radio to Idle State](#38-the-command-of-force-radio-to-idle-state)
-  - [3.9. LE Power Control](#39-LE-power-control)
+  - [3.9. LE Power Control](#39-le-power-control)
 - [4. Lab](#4-lab)
 - [5. Summary](#5-summary)
 - [Reference](#reference)

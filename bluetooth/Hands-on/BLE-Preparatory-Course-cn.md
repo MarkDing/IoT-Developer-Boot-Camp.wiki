@@ -1,4 +1,4 @@
-[English](BLE-Preparatory-Course.md) | 中文
+[English](BLE-Preparatory-Course) | 中文
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>

@@ -1,4 +1,4 @@
-[English](Bluetooth-portable-medical-application-with-high-accuracy-ADC.md) | 中文
+[English](Bluetooth-portable-medical-application-with-high-accuracy-ADC) | 中文
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>
@@ -30,7 +30,6 @@
     - [3.4.2 创建测试workspace](#342-创建测试workspace)
     - [3.4.3 如何测试](#343-如何测试)
     - [3.4.4 Reference](#344-reference)
-     </details>
 
 # 1 概述
 

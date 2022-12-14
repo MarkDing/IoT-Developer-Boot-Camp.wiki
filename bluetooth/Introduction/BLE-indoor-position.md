@@ -1,4 +1,4 @@
-English | [中文](BLE-indoor-position-cn.md) 
+English | [中文](BLE-indoor-position-cn) 
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>

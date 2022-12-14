@@ -1,4 +1,4 @@
-English | [中文](BLE-Interoperability-Test-and-Common-Issue-Diagnostic-cn.md) 
+English | [中文](BLE-Interoperability-Test-and-Common-Issue-Diagnostic-cn) 
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>

@@ -1,4 +1,4 @@
-English | [中文](Bluetooth-portable-medical-application-with-high-accuracy-ADC-cn.md) 
+English | [中文](Bluetooth-portable-medical-application-with-high-accuracy-ADC-cn) 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>
 
