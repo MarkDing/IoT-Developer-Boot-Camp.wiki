@@ -1,4 +1,4 @@
-[English](MG24-Bluetooth-OTA-hands-on) | 中文
+[English](EFR32xG24-Bluetooth-OTA-hands-on) | 中文
 
 <details>
 <summary><font size=5>Table of Contents</font> </summary>
