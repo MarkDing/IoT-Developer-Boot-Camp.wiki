@@ -1,5 +1,5 @@
 ********
-![Bluetooth](files/Bluetooth.png)
+![Bluetooth](files/bluetooth.png)
 ********
 
 <div align="center">
